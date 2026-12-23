@@ -30,7 +30,7 @@ export default (app) => {
 
     let aiSummary = "🤖 *AI Summary generation failed.*";
     try {
-      const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" });
+      const model = genAI.getGenerativeModel({ model: "gemini-3.5-flash-lite" });
       const result = await model.generateContent(prompt);
       aiSummary = result.response.text();
     } catch (error) {
@@ -85,7 +85,7 @@ export default (app) => {
 
     let aiReply = "🤖 *I had trouble processing that request.*";
     try {
-      const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" });
+      const model = genAI.getGenerativeModel({ model: "gemini-3.5-flash-lite" });
       const result = await model.generateContent(prompt);
       aiReply = result.response.text();
     } catch (error) {
