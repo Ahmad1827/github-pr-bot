@@ -4,7 +4,7 @@ Automated GitHub Pull Request reviewer with AI narration and conversational capa
 
 ## Project Architecture
 ---
-Data processing pipeline: `GitHub Webhooks` ➔ `Probot (Node.js)` ➔ `Gemini 2.5 Flash`
+Data processing pipeline: `GitHub Webhooks` ➔ `Probot (Node.js)` ➔ `Gemini 3.5 Flash-Lite`
 
 * **Automated Code Review:** Triggers immediately on `pull_request.opened`, `synchronize`, and `reopened` events.
 * **Concise AI Summaries:** Generates a strict 3-4 bullet point summary of changes and potential risks.
